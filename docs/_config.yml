@@ -1,15 +1,23 @@
 title: grimace-py
-description: Exact rooted SMILES support enumeration and next-token decoding.
+description: >-
+  Python and Rust tools for exact rooted SMILES support under RDKit's random writer,
+  next-token decoding, seeded sampling, and reusable prepared molecules.
 url: https://numpde.github.io
 baseurl: /grimace-py
 theme: minima
 markdown: kramdown
+plugins:
+  - jekyll-sitemap
 defaults:
   - scope:
       path: ""
       type: pages
     values:
       layout: page
+  - scope:
+      path: "googledbd02c4d02691f78.html"
+    values:
+      sitemap: false
 header_pages:
   - getting-started.md
   - concepts.md

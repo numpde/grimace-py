@@ -1,5 +1,6 @@
 ---
 title: Docs
+sitemap: false
 ---
 
 This directory is the GitHub Pages source for `grimace-py`.
